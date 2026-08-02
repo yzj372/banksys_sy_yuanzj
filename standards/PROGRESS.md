@@ -31,7 +31,7 @@ _暂无_
 | 9 | 配置 Ruff：`pyproject.toml`，`ruff check` 零错误 + `ruff format` 通过 | US-13 | ✅ All checks passed; 19 files formatted |
 | 10 | 编写 `Dockerfile` + `.dockerignore` | US-11 | ✅ 文件已创建 |
 | 11 | 编写 `.github/workflows/ci-cd.yml`（lint → test → build） | US-14 | ✅ 文件已创建 |
-| 12 | 全链路验证：ruff → pytest → model training → Docker build | US-11, US-14 | 🟡 Docker build 待验证 |
+| 12 | 全链路验证：ruff → pytest → model training → Docker build | US-11, US-14 | ✅ CI/CD 全链路绿 (Run #30729092112) |
 
 ---
 
@@ -49,7 +49,7 @@ _暂无_
 | M2 — 模型训练 + 在线预测可用（US-07, US-08） | 2026-08-02 | ✅ |
 | M3 — 批量预测可用（US-09） | 2026-08-02 | ✅ |
 | M4 — 测试全部通过（US-12） | 2026-08-02 | ✅ — 33 passed |
-| M5 — Docker 构建 + CI/CD 全链路绿（US-11, US-14） | TBD | 🟡 |
+| M5 — Docker 构建 + CI/CD 全链路绿（US-11, US-14） | 2026-08-02 | ✅ |
 
 ---
 
