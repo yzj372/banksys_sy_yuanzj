@@ -9,8 +9,10 @@ RUN pip install --no-cache-dir -r requirements.txt
 # 复制源码
 COPY app.py .
 COPY src/ ./src/
-COPY model/ ./model/
 COPY data/ ./data/
+
+# 离线训练模型（构建时自动完成）
+RUN mkdir -p model && python -m src.train
 
 EXPOSE 8888
 
